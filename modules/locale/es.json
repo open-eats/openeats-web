@@ -166,5 +166,15 @@
   "recipe.created_by": "Creado por",
   "recipe.last_updated": "Modificado",
   "recipe.edit_recipe": "Modificar receta",
-  "recipe.confirm_delete": "¿Está seguro de que desea borra esta receta?"
+  "recipe.confirm_delete": "¿Está seguro de que desea borra esta receta?",
+  "recipe.create.nutrition_label": "Información nutricional por porción",
+  "recipe.create.calories_label": "Calorías",
+  "recipe.create.carbs_label": "Carbohidratos (g)",
+  "recipe.create.fiber_label": "Fibra (g)",
+  "recipe.create.net_carbs_help": "Los carbohidratos netos se calculan como carbohidratos menos fibra.",
+  "recipe.nutrition": "Información nutricional por porción",
+  "recipe.calories": "Calorías",
+  "recipe.carbs": "Carbohidratos",
+  "recipe.fiber": "Fibra",
+  "recipe.net_carbs": "Carbohidratos netos"
 }

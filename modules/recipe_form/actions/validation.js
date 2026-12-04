@@ -40,6 +40,15 @@ const double = val => {
   return isNaN(val) ? 'This Field must be a Number.' : '';
 };
 
+// Nutrition values are optional: blank is fine.
+const nonNegative = val => {
+  return Number(val) < 0 ? 'This Field can\'t be negative.' : '';
+};
+
+const wholeNumber = val => {
+  return Number(val) % 1 > 0 ? 'This Field must be a whole number.' : '';
+};
+
 export default [
   { name: 'course', validators: [required] },
   { name: 'cuisine', validators: [required] },
@@ -47,6 +56,9 @@ export default [
   { name: 'prep_time', validators: [required, double] },
   { name: 'cook_time', validators: [required, double] },
   { name: 'servings', validators: [required, double] },
+  { name: 'calories', validators: [double, nonNegative, wholeNumber] },
+  { name: 'carbs', validators: [double, nonNegative] },
+  { name: 'fiber', validators: [double, nonNegative] },
   { name: 'rating', validators: [ratings] },
   { name: 'source', validators: [url] },
   { name: 'title', validators: [required] },

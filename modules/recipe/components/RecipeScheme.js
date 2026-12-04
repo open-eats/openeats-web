@@ -11,6 +11,7 @@ import RecipeHeader from './RecipeHeader'
 import RecipeFooter from './RecipeFooter'
 import IngredientButtons from './IngredientButtons'
 import InfoPanel from './InfoPanel'
+import NutritionPanel from './NutritionPanel'
 
 require("./../css/recipe.scss");
 
@@ -56,6 +57,12 @@ class RecipeScheme extends React.Component {
                   info={ this.props.info }
                   updateServings={ this.props.recipeActions.updateServings }
                   clearServings={ this.props.recipeActions.resetServings }
+                />
+                <NutritionPanel
+                  calories={ this.props.calories }
+                  carbs={ this.props.carbs }
+                  fiber={ this.props.fiber }
+                  netCarbs={ this.props.net_carbs }
                 />
               </div>
               <div className="col-sm-5 col-sm-pull-7 col-xs-12">

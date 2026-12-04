@@ -167,5 +167,15 @@
   "recipe.created_by": "Erstellt von",
   "recipe.last_updated": "Letzte Bearbeitung",
   "recipe.edit_recipe": "Rezept ändern",
-  "recipe.confirm_delete": "Wollen Sie dieses Rezept wirklich löschen?"
+  "recipe.confirm_delete": "Wollen Sie dieses Rezept wirklich löschen?",
+  "recipe.create.nutrition_label": "Nährwerte pro Portion",
+  "recipe.create.calories_label": "Kalorien",
+  "recipe.create.carbs_label": "Kohlenhydrate (g)",
+  "recipe.create.fiber_label": "Ballaststoffe (g)",
+  "recipe.create.net_carbs_help": "Netto-Kohlenhydrate werden als Kohlenhydrate minus Ballaststoffe berechnet.",
+  "recipe.nutrition": "Nährwerte pro Portion",
+  "recipe.calories": "Kalorien",
+  "recipe.carbs": "Kohlenhydrate",
+  "recipe.fiber": "Ballaststoffe",
+  "recipe.net_carbs": "Netto-Kohlenhydrate"
 }
