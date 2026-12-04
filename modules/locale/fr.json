@@ -167,5 +167,15 @@
   "recipe.created_by": "Créée par",
   "recipe.last_updated": "Dernière modification",
   "recipe.edit_recipe": "Editer la recette",
-  "recipe.confirm_delete": "Etes-vous sûr de vouloir effacer la recette ?"
+  "recipe.confirm_delete": "Etes-vous sûr de vouloir effacer la recette ?",
+  "recipe.create.nutrition_label": "Valeurs nutritionnelles par portion",
+  "recipe.create.calories_label": "Calories",
+  "recipe.create.carbs_label": "Glucides (g)",
+  "recipe.create.fiber_label": "Fibres (g)",
+  "recipe.create.net_carbs_help": "Les glucides nets correspondent aux glucides moins les fibres.",
+  "recipe.nutrition": "Valeurs nutritionnelles par portion",
+  "recipe.calories": "Calories",
+  "recipe.carbs": "Glucides",
+  "recipe.fiber": "Fibres",
+  "recipe.net_carbs": "Glucides nets"
 }

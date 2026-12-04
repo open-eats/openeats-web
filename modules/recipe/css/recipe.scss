@@ -99,6 +99,16 @@
         padding: 15px 0;
       }
     }
+    .nutrition {
+      margin-top: 15px;
+      h5 {
+        text-align: center;
+        font-weight: bold;
+      }
+      th, td {
+        text-align: center;
+      }
+    }
     .clear {
       clear: left;
       height: 0;

@@ -29,6 +29,11 @@ class RecipeForm extends React.Component {
     }
   };
 
+  // 0 is a real nutrition value, so only a missing one shows as empty.
+  getNutritionValue = value => {
+    return value === null || value === undefined ? '' : String(value);
+  };
+
   save = e => {
     e.preventDefault();
     this.props.recipeFormActions.save(this.props.form);
@@ -101,6 +106,31 @@ class RecipeForm extends React.Component {
         id: 'recipe.create.servings_placeholder',
         description: 'Servings placeholder',
         defaultMessage: 'Servings',
+      },
+      nutrition_label: {
+        id: 'recipe.create.nutrition_label',
+        description: 'Nutrition label',
+        defaultMessage: 'Nutrition per serving',
+      },
+      calories_label: {
+        id: 'recipe.create.calories_label',
+        description: 'Calories label',
+        defaultMessage: 'Calories',
+      },
+      carbs_label: {
+        id: 'recipe.create.carbs_label',
+        description: 'Carbs label',
+        defaultMessage: 'Carbs (g)',
+      },
+      fiber_label: {
+        id: 'recipe.create.fiber_label',
+        description: 'Fiber label',
+        defaultMessage: 'Fiber (g)',
+      },
+      net_carbs_help: {
+        id: 'recipe.create.net_carbs_help',
+        description: 'Net carbs explanation',
+        defaultMessage: 'Net carbs are calculated as carbs minus fiber.',
       },
       rating_label: {
         id: 'recipe.create.rating_label',
@@ -266,6 +296,41 @@ class RecipeForm extends React.Component {
                   value={ this.props.form.servings || '' }
                   errors={ this.props.form.errors.servings }
                 />
+              </div>
+              <div className="row">
+                <div className="col-xs-12">
+                  <h5>{ formatMessage(messages.nutrition_label) + " (" + formatMessage(messages.optional) + ")" }</h5>
+                </div>
+                <Input
+                  name="calories"
+                  type="number"
+                  label={ formatMessage(messages.calories_label) }
+                  size="col-sm-4 col-xs-12"
+                  change={ this.props.recipeFormActions.update }
+                  value={ this.getNutritionValue(this.props.form.calories) }
+                  errors={ this.props.form.errors.calories }
+                />
+                <Input
+                  name="carbs"
+                  type="number"
+                  label={ formatMessage(messages.carbs_label) }
+                  size="col-sm-4 col-xs-12"
+                  change={ this.props.recipeFormActions.update }
+                  value={ this.getNutritionValue(this.props.form.carbs) }
+                  errors={ this.props.form.errors.carbs }
+                />
+                <Input
+                  name="fiber"
+                  type="number"
+                  label={ formatMessage(messages.fiber_label) }
+                  size="col-sm-4 col-xs-12"
+                  change={ this.props.recipeFormActions.update }
+                  value={ this.getNutritionValue(this.props.form.fiber) }
+                  errors={ this.props.form.errors.fiber }
+                />
+                <div className="col-xs-12">
+                  <p className="help-block">{ formatMessage(messages.net_carbs_help) }</p>
+                </div>
               </div>
               <div className="row">
                 <Input
